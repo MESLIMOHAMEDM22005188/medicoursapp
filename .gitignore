@@ -1,0 +1,20 @@
+# Fichiers générés automatiquement
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDEs et éditeurs
+.idea/
+.vscode/
+*.iml
+
+# Fichiers système
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
